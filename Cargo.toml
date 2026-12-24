@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = ["crates/core", "apps/mac"]
+# Apps build only on their own platform, so pick one with -p.
+default-members = ["crates/core"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"

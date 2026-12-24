@@ -1,0 +1,9 @@
+target/
+.DS_Store
+
+# Mellow's installer and firmware. Do not redistribute them.
+*.pkg
+*.cpio
+
+# Old probe binary, built from tools/flyprobe.m
+/flyprobe

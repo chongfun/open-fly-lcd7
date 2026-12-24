@@ -1,0 +1,13 @@
+[package]
+name = "fly-lcd7-core"
+description = "Protocol, USB link and touch gestures for the Mellow FLY-USB-LCD7, for every platform"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dependencies]
+nusb = "0.2"
